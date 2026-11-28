@@ -1,0 +1,44 @@
+{
+  "mode": "real",
+  "model": "claude-haiku-5-5",
+  "run_at_utc": "2026-11-28 20:06",
+  "requests": 300,
+  "trade_accuracy_pct": 100.0,
+  "urgency_accuracy_pct": 89.0,
+  "both_correct_pct": 89.0,
+  "emergencies_in_test_set": 68,
+  "emergencies_caught": 68,
+  "emergency_recall_pct": 100.0,
+  "emergencies_missed": 0,
+  "missed_emergency_ids": [],
+  "false_emergency_alarms": 12,
+  "flagged_for_review": 20,
+  "flagged_for_review_pct": 6.7,
+  "processing_errors": 0,
+  "seconds_per_request_median": 2.15,
+  "seconds_per_request_p95": 3.97,
+  "seconds_until_emergency_flag_max": 4.8,
+  "total_run_seconds": 142.6,
+  "input_tokens": 378078,
+  "output_tokens": 128211,
+  "cost_usd_total": 0.1019,
+  "cost_usd_per_request": 0.00034,
+  "cost_usd_per_month_at_300": 0.1,
+  "urgency_matrix_true_by_predicted": {
+    "emergency": {
+      "emergency": 68,
+      "urgent": 0,
+      "routine": 0
+    },
+    "urgent": {
+      "emergency": 12,
+      "urgent": 85,
+      "routine": 6
+    },
+    "routine": {
+      "emergency": 0,
+      "urgent": 15,
+      "routine": 114
+    }
+  }
+}
