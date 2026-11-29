@@ -58,5 +58,5 @@ Full results: [results/REPORT.md](results/REPORT.md). Every prediction, with the
 
 ## Contact
 
-Want this for your own business? Charles Maxwell, AI Agent Automation, Toronto, Ontario
-[charlesmaxwell87@gmail.com](mailto:charlesmaxwell87@gmail.com) | [charlesmaxwell.ca](https://charlesmaxwell.ca) | [LinkedIn](https://www.linkedin.com/in/charles-maxwell-93a467232/)
+Want this for your own business? Maple Relay (AI Agent Automation), Toronto, Ontario
+[charlesmaxwell87@gmail.com](mailto:charlesmaxwell87@gmail.com) | [maplerelay.ca](https://maplerelay.ca) | [LinkedIn](https://www.linkedin.com/in/charles-maxwell-93a467232/)
