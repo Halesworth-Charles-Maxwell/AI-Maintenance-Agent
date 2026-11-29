@@ -43,5 +43,5 @@ Locally: `pip install -r requirements.txt`, set `ANTHROPIC_API_KEY`, then `pytho
 
 ## Contact
 
-Charles Maxwell, AI Agent Automation, Toronto, Ontario ·
-[charlesmaxwell87@gmail.com](mailto:charlesmaxwell87@gmail.com) · [charlesmaxwell.ca](https://charlesmaxwell.ca)
+Maple Relay (AI Agent Automation), Toronto, Ontario ·
+[charlesmaxwell87@gmail.com](mailto:charlesmaxwell87@gmail.com) · [maplerelay.ca](https://maplerelay.ca)
